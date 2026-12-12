@@ -30,6 +30,8 @@ build/
 *.sqlite3
 appdata.db
 backend/appdata.db
+backend/appdata.db*
+*.db.*
 
 # Logs
 *.log
